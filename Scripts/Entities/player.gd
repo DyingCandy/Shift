@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-@export var speed : int = 150
+@export var speed : int = 200
 var accel : int = 100
 @export var is_soul_controlled : bool = true
 @onready var player: CharacterBody2D = $"."

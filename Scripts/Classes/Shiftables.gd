@@ -1,4 +1,4 @@
-extends CharacterBody2D
+extends Node2D
 class_name Controllable
 
 @export var is_controlled : bool = false

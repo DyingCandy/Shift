@@ -5,7 +5,7 @@ extends StaticBody2D
 
 
 
-func open():
+func activated():
 	collision_shape_2d.queue_free()
 	animated_sprite_2d.play("Opening")
 	z_index = 1
