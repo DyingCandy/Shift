@@ -39,6 +39,7 @@ func find_nearest_shiftables():
 func shift():
 	if is_soul_controlled == true:
 		is_soul_controlled = false
+		global_position = find_nearest_shiftables().global_position
 		phantom_camera_2d.follow_target = find_nearest_shiftables()
 		find_nearest_shiftables().is_controlled = true
 		print(find_nearest_shiftables())

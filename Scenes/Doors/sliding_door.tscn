@@ -1,0 +1,210 @@
+[gd_scene format=3 uid="uid://cn5qbyc4ub2ta"]
+
+[ext_resource type="Script" uid="uid://dqiuo5t26ofbr" path="res://Scripts/Doors/sliding_door.gd" id="1_hgol1"]
+[ext_resource type="Texture2D" uid="uid://dm1yy2jfxccjn" path="res://Assets/Doors/Metal-Door-Sliding-sheet.png" id="1_wjn7s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tsxsc"]
+size = Vector2(64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hgol1"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_usnyp"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 32, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5nscg"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 64, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_acma2"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 96, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlire"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 128, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_veppo"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 160, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jnm0b"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 192, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4hnsi"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 224, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x0f7x"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 256, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6o5dt"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 288, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5q2hr"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 320, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sw04p"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 352, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jgrfb"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 384, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6sk1o"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 416, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wgcdu"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 448, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m6h3g"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 480, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5sr30"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 512, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g32c4"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 544, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tchmm"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 576, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4tgu4"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 608, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23mkd"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 640, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7un0r"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 672, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yant7"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 704, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lxwhj"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 736, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3a8fi"]
+atlas = ExtResource("1_wjn7s")
+region = Rect2(0, 768, 64, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_11ei8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hgol1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_usnyp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5nscg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_acma2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlire")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_veppo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jnm0b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4hnsi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x0f7x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6o5dt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5q2hr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sw04p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jgrfb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6sk1o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wgcdu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m6h3g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5sr30")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g32c4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tchmm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4tgu4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23mkd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7un0r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yant7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lxwhj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3a8fi")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_11ei8"]
+size = Vector2(5.25, 4)
+
+[node name="Sliding-Door" type="StaticBody2D" unique_id=1841569682]
+script = ExtResource("1_hgol1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2068431948]
+shape = SubResource("RectangleShape2D_tsxsc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1754781344]
+sprite_frames = SubResource("SpriteFrames_11ei8")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1439584070]
+position = Vector2(29, 14)
+shape = SubResource("RectangleShape2D_11ei8")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=2008585859]
+position = Vector2(-28.625, 14)
+shape = SubResource("RectangleShape2D_11ei8")
