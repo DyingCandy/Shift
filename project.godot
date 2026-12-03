@@ -38,6 +38,10 @@ enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg", "res:/
 Shiftable=""
 Player=""
 
+[gui]
+
+theme/custom_font="uid://8x3s5dqhnyi4"
+
 [input]
 
 left={

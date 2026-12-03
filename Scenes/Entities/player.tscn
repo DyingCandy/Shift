@@ -4,27 +4,6 @@
 [ext_resource type="Texture2D" uid="uid://cotfug6h2gyku" path="res://Assets/Entities/Smoke_Player.png" id="2_svftf"]
 [ext_resource type="Script" uid="uid://bd046eokvcnu2" path="res://addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd" id="3_qbyki"]
 
-[sub_resource type="Gradient" id="Gradient_svftf"]
-colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_tsxsc"]
-gradient = SubResource("Gradient_svftf")
-width = 20
-height = 20
-fill = 1
-fill_from = Vector2(0.5, 0.5)
-fill_to = Vector2(0.5, 0)
-
-[sub_resource type="Gradient" id="Gradient_qbyki"]
-offsets = PackedFloat32Array(0.003012048, 1)
-colors = PackedColorArray(0.49803922, 1, 1, 1, 1, 1, 1, 0)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_wgnvv"]
-gradient = SubResource("Gradient_qbyki")
-fill = 1
-fill_from = Vector2(0.5, 0.5)
-fill_to = Vector2(0.5, 0)
-
 [sub_resource type="Curve" id="Curve_a1rq5"]
 _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.73188406), 0.0, 0.0, 0, 0]
 point_count = 2
@@ -33,6 +12,17 @@ point_count = 2
 colors = PackedColorArray(1, 1, 1, 1, 0.96862745, 1, 0.9843137, 0.24705882)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_j8pnj"]
+radius = 5.454545
+
+[sub_resource type="Gradient" id="Gradient_qbyki"]
+offsets = PackedFloat32Array(0.003012048, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_wgnvv"]
+gradient = SubResource("Gradient_qbyki")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
 
 [node name="Player" type="CharacterBody2D" unique_id=1295105018 groups=["Player"]]
 z_index = 1
@@ -40,15 +30,6 @@ scale = Vector2(0.55, 0.55)
 collision_layer = 4
 collision_mask = 17
 script = ExtResource("1_blnjl")
-
-[node name="PointLight2D" type="PointLight2D" parent="." unique_id=752756253]
-scale = Vector2(0.7, 0.7)
-texture = SubResource("GradientTexture2D_tsxsc")
-
-[node name="Sprite2D" type="Sprite2D" parent="PointLight2D" unique_id=398200593]
-position = Vector2(-1.9073486e-06, 0)
-scale = Vector2(0.386, 0.386)
-texture = SubResource("GradientTexture2D_wgnvv")
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1222242884]
 amount = 16
@@ -75,3 +56,8 @@ process_priority = 300
 process_physics_priority = 300
 script = ExtResource("3_qbyki")
 metadata/_custom_type_script = "uid://bd046eokvcnu2"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=398200593]
+position = Vector2(-1.3351439e-06, 0)
+scale = Vector2(0.27019998, 0.27019998)
+texture = SubResource("GradientTexture2D_wgnvv")

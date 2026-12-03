@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d0by2qsuh2p0k"]
 
-[ext_resource type="Script" uid="uid://b3d8ax8y1mfdm" path="res://Scenes/lever.gd" id="1_6kuia"]
+[ext_resource type="Script" uid="uid://b3d8ax8y1mfdm" path="res://Scripts/Doors/lever.gd" id="1_6kuia"]
 [ext_resource type="Texture2D" uid="uid://cckjp4hbnkd20" path="res://icon.svg" id="1_wv1st"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wgnvv"]

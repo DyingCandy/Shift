@@ -193,6 +193,8 @@ animations = [{
 size = Vector2(5.25, 4)
 
 [node name="Sliding-Door" type="StaticBody2D" unique_id=1841569682]
+collision_layer = 16
+collision_mask = 7
 script = ExtResource("1_hgol1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2068431948]
