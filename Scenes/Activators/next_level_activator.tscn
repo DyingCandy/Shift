@@ -3,8 +3,8 @@
 [ext_resource type="Script" uid="uid://despgyrp8bsj8" path="res://next_level_activator.gd" id="1_x2jct"]
 [ext_resource type="Texture2D" uid="uid://d2lauccon44vo" path="res://Assets/Doors/Portal.png" id="2_5uldy"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_wgnvv"]
-size = Vector2(32, 32)
+[sub_resource type="CircleShape2D" id="CircleShape2D_3gr2e"]
+radius = 21.377558
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_x2jct"]
 atlas = ExtResource("2_5uldy")
@@ -96,9 +96,11 @@ collision_mask = 4
 script = ExtResource("1_x2jct")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1014905935]
-shape = SubResource("RectangleShape2D_wgnvv")
+position = Vector2(0, 3)
+shape = SubResource("CircleShape2D_3gr2e")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1379336926]
+scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_wgnvv")
 animation = &"Wooshie"
 autoplay = "Wooshie"

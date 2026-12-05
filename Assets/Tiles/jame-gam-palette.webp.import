@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://br7mbphr71qg1"
-path="res://.godot/imported/Metal Floors.png-36b10cd7f01019c23af9385e6f3afb10.ctex"
+uid="uid://b1e5er4raegyv"
+path="res://.godot/imported/jame-gam-palette.webp-9830af0e32e54ff406c6f2898242d9ee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Tiles/Metal Floors.png"
-dest_files=["res://.godot/imported/Metal Floors.png-36b10cd7f01019c23af9385e6f3afb10.ctex"]
+source_file="res://Assets/Tiles/jame-gam-palette.webp"
+dest_files=["res://.godot/imported/jame-gam-palette.webp-9830af0e32e54ff406c6f2898242d9ee.ctex"]
 
 [params]
 

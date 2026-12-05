@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dniqayv7sfvqf"
-path="res://.godot/imported/Metal-Floor.png-8c2f89317e0da8c247d6fb0baf81f92d.ctex"
+path="res://.godot/imported/Metal-Floor.png-861b52d178da03488f548686ce1e6ed7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Tiles/Metal-Floor.png"
-dest_files=["res://.godot/imported/Metal-Floor.png-8c2f89317e0da8c247d6fb0baf81f92d.ctex"]
+source_file="res://Assets/Tiles/Lab/Metal-Floor.png"
+dest_files=["res://.godot/imported/Metal-Floor.png-861b52d178da03488f548686ce1e6ed7.ctex"]
 
 [params]
 

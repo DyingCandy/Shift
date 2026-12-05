@@ -11,7 +11,7 @@ var accel : int = 100
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
 
-@export var max_distance : float = 500
+
 
 var target_time: float = 0.3
 var time_elapsed: float = 0.0
@@ -22,14 +22,16 @@ func _ready() -> void:
 func find_nearest_shiftables(): 
 	var shiftable_enemies = get_tree().get_nodes_in_group("Shiftable")
 	var nearest_shiftable : Node = null
-	var min_distance_squared : float = max_distance * max_distance
+	var min_distance_squared : float = INF
+	
 	
 	for shiftable in shiftable_enemies:
 		if not "global_position" in shiftable:
 			continue
 		
 		var distance_squared = global_position.distance_squared_to(shiftable.global_position)
-		if distance_squared < min_distance_squared:
+		if distance_squared <= min_distance_squared:
+			
 			min_distance_squared = distance_squared
 			nearest_shiftable = shiftable
 			print(nearest_shiftable)
