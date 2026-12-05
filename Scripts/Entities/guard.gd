@@ -1,5 +1,6 @@
 extends Controllable
 
+
 @onready var sprite = $AnimatedSprite2D
 var direction : Vector2
 @export var speed : int = 120
