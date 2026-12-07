@@ -1,7 +1,8 @@
 extends CharacterBody2D
 
-@export var speed : int = 200
-var accel : int = 100
+@export var friction : int = 1200
+@export var max_speed : int = 200
+@export var accel : int = 1500
 @export var is_soul_controlled : bool = true
 @onready var player: CharacterBody2D = $"."
 @onready var cpu_particles_2d: CPUParticles2D = $CPUParticles2D
@@ -11,7 +12,7 @@ var accel : int = 100
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
 
-@export var max_distance : float = 500
+
 
 var target_time: float = 0.3
 var time_elapsed: float = 0.0
@@ -22,14 +23,16 @@ func _ready() -> void:
 func find_nearest_shiftables(): 
 	var shiftable_enemies = get_tree().get_nodes_in_group("Shiftable")
 	var nearest_shiftable : Node = null
-	var min_distance_squared : float = max_distance * max_distance
+	var min_distance_squared : float = INF
+	
 	
 	for shiftable in shiftable_enemies:
 		if not "global_position" in shiftable:
 			continue
 		
 		var distance_squared = global_position.distance_squared_to(shiftable.global_position)
-		if distance_squared < min_distance_squared:
+		if distance_squared <= min_distance_squared:
+			
 			min_distance_squared = distance_squared
 			nearest_shiftable = shiftable
 			print(nearest_shiftable)
@@ -55,10 +58,9 @@ func _physics_process(delta: float) -> void:
 		collision_shape_2d.disabled = false
 		var direction = Input.get_vector("left", "right", "up", "down")
 		if direction:
-			velocity = direction * speed
+			velocity = velocity.move_toward(direction * max_speed, max_speed * accel)
 		else:
-			velocity.x = move_toward(velocity.x, 0, accel)
-			velocity.y = move_toward(velocity.y, 0, accel)
+			velocity = velocity.move_toward(Vector2.ZERO, friction)
 			
 		move_and_slide()
 	elif is_soul_controlled == false:

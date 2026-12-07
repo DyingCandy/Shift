@@ -7,7 +7,8 @@ signal activated
 var button_activated: bool = false
 
 func _ready() -> void:
-	activated.connect(object.activated)
+	if object != null:
+		activated.connect(object.activated)
 
 func _on_body_entered(body: Node2D) -> void:
 	

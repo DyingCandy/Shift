@@ -1,0 +1,31 @@
+[gd_resource type="TileSet" format=3 uid="uid://f5cy00sh3qo2"]
+
+[ext_resource type="Texture2D" uid="uid://b1e5er4raegyv" path="res://Assets/Tiles/jame-gam-palette.webp" id="1_vmou2"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ia1lp"]
+texture = ExtResource("1_vmou2")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+
+[resource]
+tile_size = Vector2i(32, 32)
+sources/1 = SubResource("TileSetAtlasSource_ia1lp")

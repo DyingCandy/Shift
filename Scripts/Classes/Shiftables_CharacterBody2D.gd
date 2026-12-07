@@ -8,7 +8,7 @@ var time_elapsed : float = 0.0
 var target_time : float = 0.3
 
 
-var accel : int = 100
+
 
 func _ready() -> void:
 	if not is_in_group("Shiftable"):

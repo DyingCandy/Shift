@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cf00jcntbfntf"
-path="res://.godot/imported/Blacknes.png-ec92462f37180a54d9b1f12ec8d807f4.ctex"
+uid="uid://br7mbphr71qg1"
+path="res://.godot/imported/Metal Floors.png-4d87d46ee09f9662a04e2683aaa57e8b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Tiles/Blacknes.png"
-dest_files=["res://.godot/imported/Blacknes.png-ec92462f37180a54d9b1f12ec8d807f4.ctex"]
+source_file="res://Assets/Tiles/Lab/Metal Floors.png"
+dest_files=["res://.godot/imported/Metal Floors.png-4d87d46ee09f9662a04e2683aaa57e8b.ctex"]
 
 [params]
 
