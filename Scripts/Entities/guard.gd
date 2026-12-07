@@ -3,17 +3,20 @@ extends Controllable_CharacterBody
 
 @onready var sprite = $AnimatedSprite2D
 var direction : Vector2
-@export var speed : int = 120
+@export var max_speed : int = 120
+var friction : int = 600
+var accel : int = 700
 
 func handle_controlled(_delta: float) -> void:
 	direction = Input.get_vector("left", "right", "up", "down")
 	if direction:
-		velocity = direction * speed
+		velocity = velocity.move_toward(direction * max_speed, max_speed * accel)
 	else:
-		velocity.x = move_toward(velocity.x, 0, accel)
-		velocity.y = move_toward(velocity.y, 0, accel)
-	animation()
+		velocity = velocity.move_toward(Vector2.ZERO, friction)
+		
 	move_and_slide()
+	animation()
+	
 
 func handle_uncontrolled(_delta: float) -> void:
 	sprite.frame = 0

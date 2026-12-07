@@ -1,7 +1,8 @@
 extends CharacterBody2D
 
-@export var speed : int = 200
-var accel : int = 100
+@export var friction : int = 1200
+@export var max_speed : int = 200
+@export var accel : int = 1500
 @export var is_soul_controlled : bool = true
 @onready var player: CharacterBody2D = $"."
 @onready var cpu_particles_2d: CPUParticles2D = $CPUParticles2D
@@ -57,10 +58,9 @@ func _physics_process(delta: float) -> void:
 		collision_shape_2d.disabled = false
 		var direction = Input.get_vector("left", "right", "up", "down")
 		if direction:
-			velocity = direction * speed
+			velocity = velocity.move_toward(direction * max_speed, max_speed * accel)
 		else:
-			velocity.x = move_toward(velocity.x, 0, accel)
-			velocity.y = move_toward(velocity.y, 0, accel)
+			velocity = velocity.move_toward(Vector2.ZERO, friction)
 			
 		move_and_slide()
 	elif is_soul_controlled == false:
