@@ -1,4 +1,4 @@
-extends Controllable
+extends Controllable_CharacterBody
 
 
 @onready var sprite = $AnimatedSprite2D
