@@ -1,4 +1,4 @@
-#Shift
+# Shift
 is a game for Phantom run by Hackclub
 
 **Shift** is a prototype for a puzzle game I want to make where you shift into parts of the room to make it through each room
