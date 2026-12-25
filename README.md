@@ -1,12 +1,20 @@
 # Shift
-is a game for Phantom run by Hackclub
+A 2d top-down puzzle game where you shift into parts of the room to solve puzzles
 
-**Shift** is a prototype for a puzzle game I want to make where you shift into parts of the room to make it through each room
+### Controls
+**Movement** --- WASD
+**Shift** --- Lshift
+**Use shifted ability** --- Spacebar
 
-I used GDscript for all the programming and Godot for the game engine.
-For the art I used PixelComposer and Aesprite aswell as an [asset pack](https://trevor-pupkin.itch.io/tech-dungeon-roguelite) (Just for the walls)
+### Tools used
+**Game Engine/Coding Language** -- Godot/GDScript
+**Art and Assets** -- Asesprite - Pixel Composer - [asset pack](https://trevor-pupkin.itch.io/tech-dungeon-roguelite)
 
-Link to Itch page ---> [Itch.io](https://dyingcandy.itch.io/shift)
+
+### Ways to play
+[Itch.io](https://dyingcandy.itch.io/shift)
+
+
 
 
 **NO AI WAS USED**
