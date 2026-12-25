@@ -17,7 +17,7 @@ A 2d top-down puzzle game where you shift into parts of the room to solve puzzle
 ### Ways to play
 [Itch.io](https://dyingcandy.itch.io/shift)
 
-![Screenshot](Screenshot 2026-12-25 at 8.39.33 AM.png)
+![Screenshot](Screenshot.png)
 
 
 **NO AI WAS USED**
